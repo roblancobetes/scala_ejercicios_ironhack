@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "C:/Users/robla/AppData/Local/Coursier/data/bin/.scala-cli.aux.exe",
+    "bsp",
+    "--json-options",
+    "C:/Users/robla/Desktop/prácticas_Big_Data/ejericios_scala/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "C:/Users/robla/Desktop/prácticas_Big_Data/ejericios_scala/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "C:/Users/robla/Desktop/prácticas_Big_Data/ejericios_scala/.scala-build/ide-envs.json",
+    "C:/Users/robla/Desktop/prácticas_Big_Data/ejericios_scala"
+  ],
+  "version": "1.19.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
