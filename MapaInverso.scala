@@ -15,6 +15,13 @@ object MapaInverso {
 
         println(inverso2.mkString("{",", ","}"))
 
+        val inverso3 = edades
+                        .groupBy(_._2)
+                        .view
+                        .mapValues(_.keys.toList)
+                        .toMap
+
+        println(inverso3.mkString("{",", ","}"))
     }
 
     def crearInverso(mapa: Map[String, Int]): MutableMap[Int,ArrayBuffer[String]] = {
